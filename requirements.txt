@@ -1,0 +1,9 @@
+# Kalayab dependencies (Python 3.12).
+# OpenRouter (openai) and SQLite (aiosqlite) are installed now so the
+# environment stays stable for the next stages.
+httpx==0.29.0
+python-dotenv==1.2.5
+openai==3.76.1
+aiosqlite==0.22.1
+pytest==9.2.0
+pytest-asyncio==1.5.0
